@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasil na Copa do Mundo | O Único Pentacampeão</title>
+    <style>
+        :root {
+            --verde: #009c3b;
+            --amarelo: #ffdf00;
+            --azul: #002776;
+            --branco: #ffffff;
+            --cinza-claro: #f4f4f4;
+            --texto: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--cinza-claro);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--verde) 60%, var(--azul));
+            color: var(--amarelo);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--amarelo);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+        }
+
+        header p {
+            color: var(--branco);
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+
+        nav {
+            background-color: var(--azul);
+            display: flex;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: var(--branco);
+            padding: 1rem 1.5rem;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--amarelo);
+            color: var(--azul);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background-color: var(--branco);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--azul);
+            border-left: 5px solid var(--verde);
+            padding-left: 10px;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        .grid-titulos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .card-titulo {
+            background: linear-gradient(45deg, var(--amarelo), #ffe866);
+            border: 2px solid var(--verde);
+            padding: 1.5rem;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .card-titulo span {
+            display: block;
+            font-size: 1.8rem;
+            color: var(--azul);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: var(--verde);
+            color: var(--branco);
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .curiosidades-lista {
+            list-style-type: none;
+        }
+
+        .curiosidades-lista li {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .curiosidades-lista li::before {
+            content: "⚽";
+            position: absolute;
+            left: 0;
+        }
+
+        footer {
+            background-color: #222;
+            color: var(--branco);
+            text-align: center;
+            padding: 1.5rem 1rem;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+
+        footer span {
+            color: var(--amarelo);
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            nav { flex-direction: column; text-align: center; }
+            th, td { padding: 0.5rem; font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Brasil na Copa do Mundo</h1>
+        <p>A história da única seleção presente em todas as edições do maior torneio do planeta</p>
+    </header>
+
+    <nav>
+        <a href="#historia">História</a>
+        <a href="#titulos">Títulos</a>
+        <a href="#estatisticas">Estatísticas</a>
+        <a href="#curiosidades">Curiosidades</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Seção História -->
+        <section id="historia">
+            <h2>Nossa História</h2>
+            <p>O Brasil é sinônimo de Copa do Mundo. Desde a primeira edição em 1930, no Uruguai, a Seleção Brasileira nunca esteve ausente de um Mundial. O país transformou o futebol em arte, encantou o planeta com o "Joga Bonito" e revelou o maior atleta de todos os tempos: o Rei Pelé.</p>
+            <p style="margin-top: 1rem;">Com uma camisa amarela icônica que impõe respeito em qualquer estádio, o Brasil construiu uma trajetória de glórias, superações e recordes que o consolidaram como o verdadeiro País do Futebol.</p>
+        </section>
+
+        <!-- Seção Títulos -->
+        <section id="titulos">
+            <h2>As Cinco Estrelas (Pentacampeão)</h2>
+            <p>O Brasil lidera isolado o ranking de conquistas mundiais. Relembre os anos das conquistas históricas:</p>
+            <div class="grid-titulos">
+                <div class="card-titulo"><span>1958</span>Suécia</div>
+                <div class="card-titulo"><span>1962</span>Chile</div>
+                <div class="card-titulo"><span>1970</span>México</div>
+                <div class="card-titulo"><span>1994</span>EUA</div>
+                <div class="card-titulo"><span>2002</span>Coreia/Japão</div>
+            </div>
+        </section>
+
+        <!-- Seção Estatísticas -->
+        <section id="estatisticas">
+            <h2>Estatísticas Gerais</h2>
+            <p>Desempenho histórico consolidado da Seleção em Copas do Mundo:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Categoria</th>
+                        <th>Dado Histórico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Participações</strong></td>
+                        <td>Presente em todas as edições históricas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Maior Artilheiro</strong></td>
+                        <td>Ronaldo Fenômeno (15 gols)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Jogador com mais Títulos</strong></td>
+                        <td>Pelé (3 Copas do Mundo: 1958, 1962 e 1970)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Partidas Jogadas</strong></td>
+                        <td>Mais de 110 jogos disputados no torneio</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Seção Curiosidades -->
+        <section id="curiosidades">
+            <h2>Curiosidades da Seleção</h2>
+            <ul class="curiosidades-lista">
+                <li><strong>O manto sagrado:</strong> O Brasil jogava de branco até a derrota na final de 1950. A icônica camisa "Canarinho" foi desenhada em um concurso nacional para trazer mais sorte e simbolizar as cores da bandeira.</li>
+                <li><strong>Recorde de Pelé:</strong> Ele continua sendo o jogador mais jovem a vencer uma Copa do Mundo e o único atleta a erguer três taças como jogador.</li>
+                <li><strong>Goleadas históricas:</strong> A maior vitória brasileira em Copas foi um avassalador 7 a 1 contra a Suécia, na Copa de 1950 disputada no Brasil.</li>
+                <li><strong>Futebol Globalizado:</strong> A Copa do Mundo de 2026 marcou uma nova era com o formato expandido para 48 seleções na América do Norte.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Memorial do Futebol Brasileiro. Feito com paixão pelo esporte <span>⚽</span></p>
+    </footer>
+
+</body>
+</html>
